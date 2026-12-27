@@ -2,6 +2,8 @@
 
 Empirical audit of two silent failure modes in secure federated clinical machine learning on CPU and `NVIDIA RTX PRO 6000 Blackwell` (`sm_120`): minority-hospital collapse under sample-weighted `FedAvg` and `L2`-sensitivity bound violations under reduced-precision (`fp16` / `bf16`) per-sample DP-SGD gradient clipping.
 
+Interactive explorer: [Blackwell sm_120 Precision Atlas](https://zuhalsicimkaradavut.com/blackwell-atlas/) · Raw GPU dataset: [ZuhalSicim/blackwell-sciml-precision-bench](https://huggingface.co/datasets/ZuhalSicim/blackwell-sciml-precision-bench)
+
 ![Federated clinical AI cohort collapse and DP-SGD clipping precision audit](docs/federated_clinical_summary.svg)
 
 ## 1. Multi-Hospital Non-IID Risk Model (`Blackwell sm_120`)
