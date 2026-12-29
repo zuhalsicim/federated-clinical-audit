@@ -1,5 +1,12 @@
 # federated-clinical-audit
 
+<p>
+  <a href="https://github.com/zuhalsicim/federated-clinical-audit/actions/workflows/ci.yml"><img src="https://github.com/zuhalsicim/federated-clinical-audit/actions/workflows/ci.yml/badge.svg" alt="CI"></a>
+  <a href="https://codecov.io/gh/zuhalsicim/federated-clinical-audit"><img src="https://codecov.io/gh/zuhalsicim/federated-clinical-audit/graph/badge.svg" alt="Codecov"></a>
+  <a href="https://codespaces.new/zuhalsicim/federated-clinical-audit"><img src="https://img.shields.io/badge/Open_in-GitHub_Codespaces-black?logo=github" alt="Open in GitHub Codespaces"></a>
+  <a href="LICENSE"><img src="https://img.shields.io/badge/License-Apache_2.0-blue.svg" alt="License: Apache-2.0"></a>
+</p>
+
 Empirical audit of two silent failure modes in secure federated clinical machine learning on CPU and `NVIDIA RTX PRO 6000 Blackwell` (`sm_120`): minority-hospital collapse under sample-weighted `FedAvg` and `L2`-sensitivity bound violations under reduced-precision (`fp16` / `bf16`) per-sample DP-SGD gradient clipping.
 
 Interactive explorer: [Blackwell sm_120 Precision Atlas](https://zuhalsicimkaradavut.com/blackwell-atlas/) · Raw GPU dataset: [ZuhalSicim/blackwell-sciml-precision-bench](https://huggingface.co/datasets/ZuhalSicim/blackwell-sciml-precision-bench)
